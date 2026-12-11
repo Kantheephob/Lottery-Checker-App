@@ -1,0 +1,15 @@
+# App colors and font. This file holds no secrets and is safe to commit.
+[theme]
+base = "light"
+primaryColor = "#4F46E5"            # indigo: buttons, selected options, links
+backgroundColor = "#F6F7FB"
+secondaryBackgroundColor = "#EEF0FA" # input boxes and table headers
+textColor = "#1E1B4B"
+borderColor = "#DDE1F0"
+showWidgetBorder = true
+baseRadius = "0.75rem"
+font = "IBM Plex Sans Thai:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "IBM Plex Sans Thai:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap, sans-serif"
+
+[client]
+toolbarMode = "minimal"
